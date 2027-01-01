@@ -418,13 +418,11 @@
   
 
   <link rel="stylesheet" href="html5/data/css/output.min.css" data-noprefix/>
-  <style>
-  /* Bigger navigation buttons on phones, upright and sideways */
-  @media (pointer: coarse) and (max-width: 500px), (pointer: coarse) and (max-height: 500px) {
-    html body #nav-controls button:before { width: 52px !important; height: 52px !important; }
-    html body #nav-controls button .icon { transform: scale(1.5) !important; }
-  }
-  </style>  
+<style>
+  /* Bigger navigation buttons on phones */
+  body.view-phone #nav-controls button:before { width: 52px; height: 52px; }
+  body.view-phone #nav-controls button .icon { transform: scale(1.5); }
+</style>
   
   
 </body>
