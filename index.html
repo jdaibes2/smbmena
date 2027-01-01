@@ -37,7 +37,7 @@
       aid: '',
       cid: 'c3d5fcfa-6e7a-4c92-8ae8-a6d9292023c4',
       playerVersion: '3.20.30234.0',
-      publishTimestamp: '2026-12-31T17:02:30.7530576Z',
+      publishTimestamp: '2027-01-01T06:49:25.4024070Z',
       maxIosVideoElements: 10,
       connectionSettings: { },
 
@@ -419,10 +419,14 @@
 
   <link rel="stylesheet" href="html5/data/css/output.min.css" data-noprefix/>
   <style>
-  /* Bigger navigation buttons on phones */
-  body.view-phone #nav-controls button:before { width: 52px; height: 52px; }
-  body.view-phone #nav-controls button .icon { transform: scale(1.5); }
-</style>
+  /* Bigger navigation buttons on phones, upright and sideways */
+  @media (pointer: coarse) and (max-width: 500px), (pointer: coarse) and (max-height: 500px) {
+    html body #nav-controls button:before { width: 52px !important; height: 52px !important; }
+    html body #nav-controls button .icon { transform: scale(1.5) !important; }
+  }
+  </style>  
+  
+  
 </body>
 <script src="html5/lib/scripts/bootstrapper.min.js"></script>
 </html>
